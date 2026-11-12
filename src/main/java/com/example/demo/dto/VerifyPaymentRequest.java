@@ -1,0 +1,8 @@
+package com.example.demo.dto;
+
+import jakarta.validation.constraints.NotBlank;
+
+public record VerifyPaymentRequest(@NotBlank String bookingRef,
+                                   @NotBlank String razorpayOrderId,
+                                   @NotBlank String razorpayPaymentId,
+                                   @NotBlank String razorpaySignature) {}
